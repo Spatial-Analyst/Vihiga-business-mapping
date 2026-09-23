@@ -24,3 +24,5 @@ Detect crowded shopping areas to plan modern markets and reduce environmental im
 
 Environmental Impact  
 Highlight potential issues from concentrated shopping activities.
+
+The datasets have not been provided because its a case sensitive dataset
